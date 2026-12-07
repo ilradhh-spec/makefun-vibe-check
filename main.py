@@ -15,6 +15,7 @@ the place is in the filename, and everybody who has inherited
 a repository like this knows that filename by heart.
 """
 
+# The whole entry is this one line; everything else in the file is plumbing.
 LINE = "Our repo has the vibe of a house renovated by four different owners: one wing in pristine TypeScript, one in jQuery, and a file called temp.js that has run production since 2019."
 
 
