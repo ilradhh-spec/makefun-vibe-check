@@ -26,6 +26,10 @@ python3 main.py
 
 It prints the line — one line, nothing else. Python 3, standard library only, deterministic.
 
+## Why this line
+
+Every clause points at something a real engineer has actually opened at 2 a.m.: the wing nobody dares to touch, the wing somebody polished for a demo, and the file whose name is a lie about how long it was supposed to live. The joke is recognition, not exaggeration.
+
 ## Verification
 
 Three quick checks were run against this entry before submitting:
